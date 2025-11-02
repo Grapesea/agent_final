@@ -1,0 +1,13 @@
+# 核心依赖
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langgraph>=0.2.0
+snownlp>=0.12.3
+
+# 需要解释一下的是 sqlite3 已经在 Python 内置，无需安装
+
+# 可选：如果遇到依赖问题，可以尝试以下版本
+# langchain==0.3.1
+# langchain-openai==0.2.1
+# langgraph==0.2.16
+# snownlp==0.12.3
